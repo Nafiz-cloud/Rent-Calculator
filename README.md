@@ -5,11 +5,11 @@ It considers rent, food cost, and electricity charges, then divides the total co
 #Features
 #Takes input for:
 
-Total rent
-Total food cost
-Electricity units spent
-Charge per unit of electricity
-Number of persons sharing the flat
-Calculates total electricity cost
-Calculates total expense (rent + food + electricity)
-Divides the cost equally among all persons
+Total rent,
+Total food cost,
+Electricity units spent,
+Charge per unit of electricity,
+Number of persons sharing the flat.
+Calculates total electricity cost,
+Calculates total expense (rent + food + electricity),
+Divides the cost equally among all persons.
